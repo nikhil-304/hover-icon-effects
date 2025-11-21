@@ -1,0 +1,93 @@
+/* Reset default margins, padding, and set box-sizing for all elements */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Set html and body to full height and width */
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+/* Style for all images: make them fill their container and cover properly */
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Main section styling: full viewport width and height, dark background, flex layout */
+section{
+    position: relative;
+    width: 100vw;
+    height: 100svh;
+    background-color: #F0EFEA;
+    /* background-image: url('images/wallpaper.png');
+    background-size: cover;
+    background-position: center; */
+    color: #e3e3db;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5em;
+    overflow: hidden;
+}
+
+/* Container for profile images: flex layout, centered */
+.profile-images{
+    width: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Individual image wrapper: fixed size, padding, pointer cursor for hover */
+.img{
+    position: relative;
+    width: 70px;
+    height: 70px;
+    padding: 5px;
+    cursor: pointer;
+    will-change: width, height;
+}
+
+/* Style for the img element inside .img: rounded corners */
+.img img{
+    border-radius: 0.5rem;
+}
+
+/* Credits section styling */
+.credits {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    padding: 20px;
+}
+
+.credits p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.socials a {
+    color: #333;
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+
+.socials a:hover {
+    color: #0077b5; /* LinkedIn blue for hover */
+}
