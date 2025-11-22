@@ -10,6 +10,39 @@ html, body{
     height: 100%;
     width: 100%;
 }
+body {
+    /* cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 21 21'><path d='M 1.399 4.614 C 0.637 2.605 2.605 0.637 4.614 1.399 L 16.146 5.773 C 18.285 6.585 18.292 9.609 16.157 10.43 L 12.222 11.944 C 12.094 11.993 11.993 12.094 11.944 12.222 L 10.43 16.157 C 9.609 18.292 6.585 18.285 5.773 16.146 Z' fill='rgb(74, 119, 255)' stroke-width='2.79' stroke='rgb(255,255,255)' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray=''></path></svg>") 12 12, auto; */
+    cursor: none;
+}
+
+.cursor {
+  width: 30px;
+  height: 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  background: url('images/cursor.svg') no-repeat center / contain;
+  z-index: 9999;
+}
+
+.name-box {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+  transform: translate(-50%, -50%);
+  background: rgb(74, 119, 255);
+  color: white;
+  padding: 4px 25px;
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  z-index: 9998;
+}
+
 
 /* Style for all images: make them fill their container and cover properly */
 img{
@@ -50,7 +83,7 @@ section{
     width: 70px;
     height: 70px;
     padding: 5px;
-    cursor: pointer;
+    /* cursor: pointer; */
     will-change: width, height;
 }
 
@@ -86,6 +119,7 @@ section{
     color: #333;
     font-size: 24px;
     transition: color 0.3s ease;
+    cursor: none;
 }
 
 .socials a:hover {
